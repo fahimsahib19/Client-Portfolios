@@ -8,7 +8,8 @@ Each portfolio is a fast, self-contained static site: a single `index.html` with
 
 | Preview | Client | Role | Live site |
 |---|---|---|---|
-| <img src="previews/fahim-sahib.jpg" width="260"> | **Fahim Sahib** | Senior Business Analyst & Data Engineer | — |
+| <img src="previews/molly-dilalla.jpg" width="260"> | **Molly DiLalla** | Global SAP & IT Consultant | — |
+| <img src="previews/fahim-sahib.jpg" width="260"> | **Fahim Sahib** | Senior Business Analyst & Data Engineer | [fahimsahib.com](https://fahimsahib.com) |
 | <img src="previews/ciaran-savage.jpg" width="260"> | **Ciaran Savage** | Entrepreneur & Investor | — |
 | <img src="previews/phoebe-davenport.jpg" width="260"> | **Phoebe M. Davenport** | Senior Global Enterprise Account Executive | [phebe.site](https://phebe.site) |
 | <img src="previews/saad-al-gburi.jpg" width="260"> | **Saad Al-Gburi** | Architectural Designer & BIM Specialist | [saad-raad.com](https://saad-raad.com) |

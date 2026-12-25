@@ -1,9 +1,16 @@
 [
   {
+    "folder": "molly-dilalla",
+    "name": "Molly DiLalla",
+    "role": "Global SAP & IT Consultant, Global Enterprise Partners",
+    "domain": null,
+    "branch": "deploy/molly-dilalla"
+  },
+  {
     "folder": "fahim-sahib",
     "name": "Fahim Sahib",
     "role": "Senior Business Analyst & Data Engineer",
-    "domain": null,
+    "domain": "fahimsahib.com",
     "branch": "deploy/fahim-sahib"
   },
   {

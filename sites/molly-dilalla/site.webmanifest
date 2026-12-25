@@ -1,0 +1,20 @@
+{
+  "name": "Molly DiLalla",
+  "short_name": "Molly DiLalla",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ffc097",
+  "background_color": "#fff7f0",
+  "display": "standalone",
+  "start_url": "/"
+}
